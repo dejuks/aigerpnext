@@ -1,0 +1,2 @@
+include MANIFEST.in
+recursive-include aig_procurement *.css *.js *.json *.html *.svg *.py

@@ -1,0 +1,213 @@
+/* ==========================================================================
+   Adama Investment Group — ERPNext theme
+
+   One palette, applied through Frappe's own CSS variables, so the whole Desk
+   follows it: lists, forms, sidebar, buttons, dialogs and the portal.
+
+   To rebrand, change the five values in the AIG palette block, then run:
+       bench build --app aig_procurement
+   ========================================================================== */
+
+:root {
+  /* ---- AIG palette ----------------------------------------------------- */
+  --aig-green: #0f6b4f;        /* primary: headers, buttons, links */
+  --aig-green-dark: #0a4f3a;   /* hover and pressed */
+  --aig-gold: #c8a24a;         /* accent: highlights, active indicators */
+  --aig-ink: #16211d;          /* body text */
+  --aig-paper: #f4f6f5;        /* page background */
+
+  /* ---- mapped onto Frappe ---------------------------------------------- */
+  --primary: var(--aig-green);
+  --primary-color: var(--aig-green);
+  --text-on-primary: #ffffff;
+
+  --border-radius: 8px;
+  --border-radius-md: 10px;
+  --border-radius-lg: 14px;
+}
+
+/* --------------------------------------------------------------------------
+   Light theme
+   -------------------------------------------------------------------------- */
+
+[data-theme="light"] {
+  --bg-color: var(--aig-paper);
+  --fg-color: #ffffff;
+  --navbar-bg: #ffffff;
+  --card-bg: #ffffff;
+  --control-bg: #eef1f0;
+  --control-bg-on-gray: #e6eae8;
+  --border-color: #dde3e0;
+  --text-color: var(--aig-ink);
+  --heading-color: var(--aig-ink);
+  --text-muted: #6a7a74;
+  --sidebar-select-color: #e7f1ed;
+}
+
+/* --------------------------------------------------------------------------
+   Dark theme — same identity, legible at night
+   -------------------------------------------------------------------------- */
+
+[data-theme="dark"] {
+  --aig-green: #3fae88;
+  --aig-green-dark: #2f8f6e;
+  --bg-color: #111714;
+  --fg-color: #18211d;
+  --navbar-bg: #18211d;
+  --card-bg: #18211d;
+  --control-bg: #202b26;
+  --border-color: #2b3833;
+  --text-color: #e8efec;
+  --heading-color: #ffffff;
+  --text-muted: #9aaaa4;
+  --sidebar-select-color: #223029;
+}
+
+/* --------------------------------------------------------------------------
+   Navbar: a green rule under it, so every page is visibly AIG
+   -------------------------------------------------------------------------- */
+
+.navbar {
+  border-bottom: 3px solid var(--aig-green);
+  box-shadow: 0 1px 3px rgba(16, 36, 29, 0.06);
+}
+
+.navbar .navbar-brand img,
+.navbar .app-logo {
+  height: 26px;
+  width: auto;
+}
+
+/* --------------------------------------------------------------------------
+   Buttons
+   -------------------------------------------------------------------------- */
+
+.btn-primary,
+.btn-primary:focus {
+  background-color: var(--aig-green);
+  border-color: var(--aig-green);
+  color: #fff;
+}
+
+.btn-primary:hover,
+.btn-primary:active {
+  background-color: var(--aig-green-dark);
+  border-color: var(--aig-green-dark);
+}
+
+.btn-secondary {
+  border-radius: var(--border-radius);
+}
+
+/* --------------------------------------------------------------------------
+   Page heading and sidebar
+   -------------------------------------------------------------------------- */
+
+.page-head {
+  background: var(--fg-color);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.page-title .title-text {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.sidebar-item.selected,
+.standard-sidebar-item.selected {
+  background: var(--sidebar-select-color);
+  border-left: 3px solid var(--aig-green);
+}
+
+/* --------------------------------------------------------------------------
+   Cards, lists and tables
+   -------------------------------------------------------------------------- */
+
+.widget,
+.form-section,
+.frappe-card {
+  border-radius: var(--border-radius-md);
+  border: 1px solid var(--border-color);
+  box-shadow: none;
+}
+
+.list-row-head {
+  background: var(--control-bg);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.list-row:hover {
+  background: var(--sidebar-select-color);
+}
+
+.grid-heading-row {
+  background: var(--control-bg);
+}
+
+/* --------------------------------------------------------------------------
+   Workflow and status colours, tuned to the palette
+   -------------------------------------------------------------------------- */
+
+.indicator-pill.green,
+.indicator.green::before {
+  background: rgba(15, 107, 79, 0.12);
+  color: var(--aig-green);
+}
+
+.indicator-pill.orange,
+.indicator.orange::before {
+  background: rgba(200, 162, 74, 0.16);
+  color: #8a6d21;
+}
+
+/* The procurement method chip, wherever it is shown in a list */
+[data-fieldname="custom_procurement_method"] .control-value,
+.aig-method {
+  font-weight: 600;
+  color: var(--aig-green);
+}
+
+/* --------------------------------------------------------------------------
+   AIG dashboard banner, drawn by aig.bundle.js on the workspace
+   -------------------------------------------------------------------------- */
+
+.aig-banner {
+  background: linear-gradient(135deg, var(--aig-green) 0%, var(--aig-green-dark) 100%);
+  color: #fff;
+  border-radius: var(--border-radius-lg);
+  padding: 20px 24px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.aig-banner h3 {
+  margin: 0 0 4px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.aig-banner p {
+  margin: 0;
+  font-size: 12.5px;
+  opacity: 0.85;
+}
+
+.aig-banner .aig-rule {
+  border-left: 3px solid var(--aig-gold);
+  padding-left: 12px;
+  font-size: 12px;
+  line-height: 1.6;
+  opacity: 0.95;
+}
+
+/* --------------------------------------------------------------------------
+   Print: keep the forms black on white
+   -------------------------------------------------------------------------- */
+
+@media print {
+  .aig-banner { display: none; }
+}

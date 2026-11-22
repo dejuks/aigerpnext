@@ -1,0 +1,16 @@
+[project]
+name = "aig_procurement"
+version = "1.0.0"
+description = "Procurement and payment controls for Adama Investment Group, following the OCC manual"
+authors = [{ name = "Adama Investment Group", email = "it@aig.et" }]
+requires-python = ">=3.10"
+readme = "README.md"
+dynamic = ["dependencies"]
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[tool.bench.frappe-dependencies]
+frappe = ">=15.0.0,<17.0.0"
+erpnext = ">=15.0.0,<17.0.0"
