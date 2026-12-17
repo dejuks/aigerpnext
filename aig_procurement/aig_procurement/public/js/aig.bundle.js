@@ -13,6 +13,56 @@ const AIG = {
   UNLIMITED_DIRECT: "Unlimited Direct Purchase",
 };
 
+// --------------------------------------------------------------------------
+// Scope: the AIG theme applies to buying pages only. Every other module keeps
+// the stock ERPNext look, so nobody is surprised in Accounts or HR.
+// --------------------------------------------------------------------------
+
+AIG.SCOPED_DOCTYPES = new Set([
+  "Material Request",
+  "Request for Quotation",
+  "Supplier Quotation",
+  "Purchase Order",
+  "Purchase Receipt",
+  "Purchase Invoice",
+  "Supplier",
+  "Supplier Group",
+  "Supplier Scorecard",
+  "AIG Proforma Analysis",
+  "AIG Tender",
+  "AIG Model 42 Handover",
+  "AIG Procurement Settings",
+]);
+
+AIG.SCOPED_WORKSPACES = new Set(["Buying", "AIG Procurement", "Payables"]);
+
+AIG.apply_scope = function () {
+  const route = (frappe.get_route && frappe.get_route()) || [];
+  let on = false;
+
+  if (route[0] === "Workspaces" && AIG.SCOPED_WORKSPACES.has(route[1])) {
+    on = true;
+  } else if (route[1] && AIG.SCOPED_DOCTYPES.has(route[1])) {
+    // List, Form, report, Tree, dashboard-view all put the doctype second
+    on = true;
+  } else if (route[0] === "Form" && route[1] === "AIG Procurement Settings") {
+    on = true;
+  }
+
+  document.body.classList.toggle("aig-buying", on);
+};
+
+$(document).on("app_ready", function () {
+  AIG.apply_scope();
+  if (frappe.router && frappe.router.on) {
+    frappe.router.on("change", () => AIG.apply_scope());
+  }
+});
+
+$(document).on("page-change", function () {
+  AIG.apply_scope();
+});
+
 AIG.settings = null;
 
 AIG.get_settings = function () {

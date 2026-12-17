@@ -1,0 +1,301 @@
+{
+  "server_scripts": [
+    "AIG - MR estimated cost and tier",
+    "AIG Award By Item",
+    "AIG Bid Doc Prepare",
+    "AIG Bidder Needs Published Bid",
+    "AIG Bulk Tender Award",
+    "AIG Can Make RFQ",
+    "AIG Cast Vote",
+    "AIG Get Purchasers",
+    "AIG Item Approval Guard",
+    "AIG Item New Is Pending",
+    "AIG Item Notify Approvers",
+    "AIG Make Stock Items",
+    "AIG MR Allow Edit After Submit",
+    "AIG MR Default Warehouse",
+    "AIG MR Gate",
+    "AIG MR Hidden Placeholder Item",
+    "AIG MR Purchase Method",
+    "AIG MR Recalc After Submit Edit",
+    "AIG MR Stock Qty Sync",
+    "AIG MR Stock Qty Sync After Submit",
+    "AIG MR Total After Save",
+    "AIG MR Total After Submit",
+    "AIG Payment Request Fill Requester",
+    "AIG PO Block Unapproved Items",
+    "AIG PO Committee Head From Request",
+    "AIG PO Default Warehouse",
+    "AIG PO From MR API",
+    "AIG PO Lowest Quotation Rule",
+    "AIG PO Minutes File Access After Save",
+    "AIG PO Minutes File Access After Save (Submitted Document)",
+    "AIG PO Minutes From RFQ Before Save",
+    "AIG PO Minutes From RFQ Before Save (Submitted Document)",
+    "AIG PO Minutes Lock Before Save",
+    "AIG PO Minutes Lock Before Save (Submitted Document)",
+    "AIG PO Vote Time Before Save",
+    "AIG PO Vote Time Before Save (Submitted Document)",
+    "AIG PR Info API",
+    "AIG Procurement Request",
+    "AIG Quotation Evaluation Check",
+    "AIG Receipt Notice",
+    "AIG RFQ Block Bulk Tender",
+    "AIG RFQ Purchaser Only",
+    "AIG RFQ Quotations",
+    "AIG RFQ Quotes",
+    "AIG RFQ Three Suppliers",
+    "AIG Set Purchase Method API",
+    "AIG Tender Bidder Check",
+    "Assigning Purchaser Committee",
+    "Bulk Tender One Per Request",
+    "Material Request Visibility",
+    "Payment Entry Approval",
+    "Payment Entry Script",
+    "Payment Order Approval - Before Submit",
+    "Payment Order Approval-validation",
+    "Purchase Receipt",
+    "Re Material Request",
+    "reject_material_request"
+  ],
+  "client_scripts": [
+    "AIG Bulk Tender Buttons",
+    "AIG Hide Create for Director",
+    "AIG Material Request",
+    "AIG MR Bid Document Gate",
+    "AIG MR Change Method",
+    "AIG MR Method Visibility",
+    "AIG MR Purchaser Next Action",
+    "AIG MR Show Item Column",
+    "AIG MR Tender Bidders",
+    "AIG Payment Request",
+    "AIG Payment Request Flow",
+    "AIG Payment Request Menu",
+    "AIG Payment Request Net Tile",
+    "AIG Payment Request Purpose Visible",
+    "AIG Payment Request UI",
+    "AIG PO Create Menu",
+    "AIG PO From Request",
+    "AIG PO Minutes Viewer",
+    "AIG Purchase Receipt Invoice Button",
+    "AIG Purchaser List",
+    "AIG RFQ Award",
+    "AIG RFQ Minutes Witness",
+    "AIG_Quotation_Evaluation",
+    "Committee Approval",
+    "Material Request Rejection",
+    "Payment Order client",
+    "Payment Request Client",
+    "PO Direct purchase and unlimeted",
+    "PO link Stock Entry",
+    "PO-ECost",
+    "Purchase Invoice",
+    "Receive to Store"
+  ],
+  "left_in_ui": [
+    {
+      "name": "AIG Agro Delivery Guard",
+      "why": "not procurement (payroll, leave, sales, store, etc.)"
+    },
+    {
+      "name": "AIG Distributor Stock Entry Guard",
+      "why": "not procurement (payroll, leave, sales, store, etc.)"
+    },
+    {
+      "name": "AIG Distributor Transfer - Workflow Automation",
+      "why": "not procurement (payroll, leave, sales, store, etc.)"
+    },
+    {
+      "name": "AIG Lowest Quotation",
+      "why": "disabled in UI, not migrated"
+    },
+    {
+      "name": "AIG Payment Request",
+      "why": "Workflow Task: attached to a workflow transition by name, stays in the UI"
+    },
+    {
+      "name": "AIG Payment Request 2",
+      "why": "Workflow Task: attached to a workflow transition by name, stays in the UI"
+    },
+    {
+      "name": "AIG Reset Bank Signatories",
+      "why": "Workflow Task: attached to a workflow transition by name, stays in the UI"
+    },
+    {
+      "name": "AIG Sales Reconciliation Guard",
+      "why": "not procurement (payroll, leave, sales, store, etc.)"
+    },
+    {
+      "name": "AIG Sales Reconciliation Validation",
+      "why": "not procurement (payroll, leave, sales, store, etc.)"
+    },
+    {
+      "name": "Assign Random Inspection Committee",
+      "why": "disabled in UI, not migrated"
+    },
+    {
+      "name": "Consultant Rejection",
+      "why": "not procurement (payroll, leave, sales, store, etc.)"
+    },
+    {
+      "name": "get employees",
+      "why": "not procurement (payroll, leave, sales, store, etc.)"
+    },
+    {
+      "name": "Link Quality Inspection to Stock Entry",
+      "why": "not procurement (payroll, leave, sales, store, etc.)"
+    },
+    {
+      "name": "Material Request Naming",
+      "why": "disabled in UI, not migrated"
+    },
+    {
+      "name": "project_sales_order_script_two",
+      "why": "not procurement (payroll, leave, sales, store, etc.)"
+    },
+    {
+      "name": "Reject Timesheet API",
+      "why": "not procurement (payroll, leave, sales, store, etc.)"
+    },
+    {
+      "name": "reject_sales_order",
+      "why": "not procurement (payroll, leave, sales, store, etc.)"
+    },
+    {
+      "name": "Resolve First Approver",
+      "why": "not procurement (payroll, leave, sales, store, etc.)"
+    },
+    {
+      "name": "Share Leave Application with Approvers",
+      "why": "not procurement (payroll, leave, sales, store, etc.)"
+    },
+    {
+      "name": "Stock Entry - Validate Material Return",
+      "why": "not procurement (payroll, leave, sales, store, etc.)"
+    },
+    {
+      "name": "Switch Approver to HR Manager",
+      "why": "not procurement (payroll, leave, sales, store, etc.)"
+    },
+    {
+      "name": "test rr",
+      "why": "disabled in UI, not migrated"
+    },
+    {
+      "name": "Time Sheet Doc Type Script",
+      "why": "not procurement (payroll, leave, sales, store, etc.)"
+    },
+    {
+      "name": "User List Permission",
+      "why": "disabled in UI, not migrated"
+    },
+    {
+      "name": "AIG Distributor Transfer - Stock Entry Filter",
+      "why": "not procurement (payroll, store, sales, etc.)"
+    },
+    {
+      "name": "AIG Distributor Transfer - Stock Reference Filter",
+      "why": "not procurement (payroll, store, sales, etc.)"
+    },
+    {
+      "name": "AIG MR Create Menu",
+      "why": "disabled in UI, not migrated"
+    },
+    {
+      "name": "AIG MR Hide RFQ For Non Purchaser",
+      "why": "disabled in UI, not migrated"
+    },
+    {
+      "name": "AIG Procurement Request",
+      "why": "disabled in UI, not migrated"
+    },
+    {
+      "name": "AIG Stock Entry Source Warehouse Fix",
+      "why": "not procurement (payroll, store, sales, etc.)"
+    },
+    {
+      "name": "Consultant Reject",
+      "why": "not procurement (payroll, store, sales, etc.)"
+    },
+    {
+      "name": "custom_national_id",
+      "why": "not procurement (payroll, store, sales, etc.)"
+    },
+    {
+      "name": "get employees",
+      "why": "not procurement (payroll, store, sales, etc.)"
+    },
+    {
+      "name": "Make payment payroll",
+      "why": "disabled in UI, not migrated"
+    },
+    {
+      "name": "Monthly Service Report",
+      "why": "disabled in UI, not migrated"
+    },
+    {
+      "name": "mr",
+      "why": "disabled in UI, not migrated"
+    },
+    {
+      "name": "Overtime",
+      "why": "not procurement (payroll, store, sales, etc.)"
+    },
+    {
+      "name": "Payment Entry Client",
+      "why": "disabled in UI, not migrated"
+    },
+    {
+      "name": "Payroll entry slip",
+      "why": "not procurement (payroll, store, sales, etc.)"
+    },
+    {
+      "name": "Payroll Journal entryt",
+      "why": "not procurement (payroll, store, sales, etc.)"
+    },
+    {
+      "name": "Payroll Payment Day",
+      "why": "not procurement (payroll, store, sales, etc.)"
+    },
+    {
+      "name": "Payroll Payment entry",
+      "why": "not procurement (payroll, store, sales, etc.)"
+    },
+    {
+      "name": "PR hide actions for purchaser",
+      "why": "disabled in UI, not migrated"
+    },
+    {
+      "name": "Project Sales Order",
+      "why": "not procurement (payroll, store, sales, etc.)"
+    },
+    {
+      "name": "Salary slip in Role",
+      "why": "not procurement (payroll, store, sales, etc.)"
+    },
+    {
+      "name": "Salary slip Report",
+      "why": "disabled in UI, not migrated"
+    },
+    {
+      "name": "Service report",
+      "why": "not procurement (payroll, store, sales, etc.)"
+    },
+    {
+      "name": "Stock Entry - Assignment",
+      "why": "not procurement (payroll, store, sales, etc.)"
+    },
+    {
+      "name": "Stock Entry - Return Materials Button",
+      "why": "not procurement (payroll, store, sales, etc.)"
+    },
+    {
+      "name": "Stock Entry Committee Button",
+      "why": "disabled in UI, not migrated"
+    },
+    {
+      "name": "Time sheet script",
+      "why": "not procurement (payroll, store, sales, etc.)"
+    }
+  ]
+}

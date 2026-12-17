@@ -10,7 +10,7 @@ import frappe
 from frappe.custom.doctype.custom_field.custom_field import create_custom_fields
 
 from aig_procurement.rules import DIRECT_REASONS, METHODS
-from aig_procurement.setup import doctypes, print_formats, workflows
+from aig_procurement.setup import doctypes, print_formats, roles, workflows
 
 ROLES = [
     "AIG Evaluation Committee",
@@ -35,6 +35,7 @@ def after_install():
     create_fields()
     report = workflows.create_all()
     print_formats.create_all()
+    roles.apply_all()
     seed_settings()
     frappe.db.commit()
     announce(report)
